@@ -11,10 +11,12 @@ interface SkillsSectionProps {
     cap1Body: string;
     cap2Title: string;
     cap2Body: string;
+    viewAllBtn?: string;
   };
+  onViewAll?: () => void;
 }
 
-export function SkillsSection({ copy }: SkillsSectionProps) {
+export function SkillsSection({ copy, onViewAll }: SkillsSectionProps) {
   const columns = [
     {
       kicker: "01 // CORE",
@@ -42,6 +44,8 @@ export function SkillsSection({ copy }: SkillsSectionProps) {
         kicker={copy.sec4Kicker}
         title={copy.sec4Title}
         hint={copy.sec4Hint}
+        actionLabel={copy.viewAllBtn}
+        onAction={onViewAll}
       />
 
       <div className="ed-cap-grid">

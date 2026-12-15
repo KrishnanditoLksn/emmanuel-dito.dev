@@ -1,26 +1,38 @@
 import { useState } from "react";
-import { PortfolioProject } from "../../../domain/portfolio/entities";
+import {
+  Lang,
+  PortfolioProject,
+  ProjectCategory,
+} from "../../../domain/portfolio/entities";
 import { EditorialButton } from "../atoms/EditorialButton";
 import { SectionHeader } from "../atoms/SectionHeader";
 
 interface ProjectsSectionProps {
+  lang: Lang;
   projects: PortfolioProject[];
+  categories: ProjectCategory[];
   copy: {
     sec2Kicker: string;
     sec2Title: string;
     sec2Hint: string;
     filterAll: string;
-    filterKotlin: string;
-    filterPython: string;
     specYear: string;
     specStack: string;
     specRole: string;
     btnOpenRepo: string;
+    viewAllBtn?: string;
   };
+  onViewAll?: () => void;
 }
 
-export function ProjectsSection({ projects, copy }: ProjectsSectionProps) {
-  const [filter, setFilter] = useState<"all" | "kotlin" | "python">("all");
+export function ProjectsSection({
+  lang,
+  projects,
+  categories,
+  copy,
+  onViewAll,
+}: ProjectsSectionProps) {
+  const [filter, setFilter] = useState<string>("all");
   const [selectedIdx, setSelectedIdx] = useState(0);
 
   const filtered = projects
@@ -35,6 +47,8 @@ export function ProjectsSection({ projects, copy }: ProjectsSectionProps) {
         kicker={copy.sec2Kicker}
         title={copy.sec2Title}
         hint={copy.sec2Hint}
+        actionLabel={copy.viewAllBtn}
+        onAction={onViewAll}
       />
 
       <div className="ed-filter-bar">
@@ -46,20 +60,16 @@ export function ProjectsSection({ projects, copy }: ProjectsSectionProps) {
           >
             {copy.filterAll}
           </EditorialButton>
-          <EditorialButton
-            variant="pill"
-            active={filter === "kotlin"}
-            onClick={() => setFilter("kotlin")}
-          >
-            {copy.filterKotlin}
-          </EditorialButton>
-          <EditorialButton
-            variant="pill"
-            active={filter === "python"}
-            onClick={() => setFilter("python")}
-          >
-            {copy.filterPython}
-          </EditorialButton>
+          {categories.map((cat) => (
+            <EditorialButton
+              key={cat.id}
+              variant="pill"
+              active={filter === cat.id}
+              onClick={() => setFilter(cat.id)}
+            >
+              {lang === "id" ? cat.labelId : cat.labelEn}
+            </EditorialButton>
+          ))}
         </div>
         <span className="font-editorial-mono" style={{ color: "var(--muted)" }}>
           2024 — 2025

@@ -11,9 +11,16 @@ import { CultureDetailPanel } from "../molecules/CultureDetailPanel";
 interface ThingsILoveSectionProps {
   lang: Lang;
   data: CultureCollection;
+  viewAllLabel?: string;
+  onViewAll?: () => void;
 }
 
-export function ThingsILoveSection({ lang, data }: ThingsILoveSectionProps) {
+export function ThingsILoveSection({
+  lang,
+  data,
+  viewAllLabel,
+  onViewAll,
+}: ThingsILoveSectionProps) {
   const [selected, setSelected] = useState<{
     type: CultureCategory;
     idx: number;
@@ -45,7 +52,13 @@ export function ThingsILoveSection({ lang, data }: ThingsILoveSectionProps) {
 
   return (
     <section id="sec-love" className="ed-section">
-      <SectionHeader kicker={data.kicker} title="Things I Love" hint={data.hint} />
+      <SectionHeader
+        kicker={data.kicker}
+        title="Things I Love"
+        hint={data.hint}
+        actionLabel={viewAllLabel}
+        onAction={onViewAll}
+      />
 
       <div className="ed-love-grid">
         {/* Column 1: Things I Love */}

@@ -5,6 +5,7 @@ import {
   EditorialQuote,
   Lang,
   PortfolioProject,
+  ProjectCategory,
 } from "../../domain/portfolio/entities";
 import { Experience } from "../../components/data/ResumeData";
 
@@ -18,6 +19,14 @@ export interface PortfolioMeta {
 }
 
 export const portfolioMeta: PortfolioMeta = contentJson.meta;
+
+export const projectCategories: ProjectCategory[] =
+  ((contentJson as Record<string, unknown>).projectCategories as
+    | ProjectCategory[]
+    | undefined) ?? [
+    { id: "kotlin", labelId: "KOTLIN / MOBILE", labelEn: "KOTLIN / MOBILE" },
+    { id: "python", labelId: "PYTHON / ML", labelEn: "PYTHON / ML" },
+  ];
 
 export const editorialQuotes: Record<Lang, EditorialQuote[]> =
   contentJson.quotes as Record<Lang, EditorialQuote[]>;

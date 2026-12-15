@@ -20,12 +20,19 @@ interface AboutSectionProps {
     dossierLocLbl: string;
     dossierLocVal: string;
     dossierMailLbl: string;
+    viewAllBtn?: string;
   };
   email: string;
   onNavigate: (id: SectionId) => void;
+  onViewAll?: () => void;
 }
 
-export function AboutSection({ copy, email, onNavigate }: AboutSectionProps) {
+export function AboutSection({
+  copy,
+  email,
+  onNavigate,
+  onViewAll,
+}: AboutSectionProps) {
   return (
     <section id="sec-about" className="ed-section">
       <SectionHeader
@@ -33,6 +40,8 @@ export function AboutSection({ copy, email, onNavigate }: AboutSectionProps) {
         title={copy.sec1Title}
         hint={copy.updatedDec}
         animatedRule
+        actionLabel={copy.viewAllBtn}
+        onAction={onViewAll}
       />
 
       <div className="ed-about-grid">

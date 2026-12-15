@@ -12,10 +12,16 @@ interface JournalSectionProps {
     readMore: string;
     backJournal: string;
     tocHeading: string;
+    viewAllBtn?: string;
   };
+  onViewAll?: () => void;
 }
 
-export function JournalSection({ articles, copy }: JournalSectionProps) {
+export function JournalSection({
+  articles,
+  copy,
+  onViewAll,
+}: JournalSectionProps) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const [activeTocIdx, setActiveTocIdx] = useState(0);
 
@@ -27,6 +33,8 @@ export function JournalSection({ articles, copy }: JournalSectionProps) {
         kicker={copy.sec3Kicker}
         title={copy.sec3Title}
         hint={copy.sec3Hint}
+        actionLabel={copy.viewAllBtn}
+        onAction={onViewAll}
       />
 
       {current === null ? (

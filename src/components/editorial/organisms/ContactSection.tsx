@@ -18,7 +18,9 @@ interface ContactSectionProps {
     btnTransmit: string;
     msgPlaceholder: string;
     sentNotice: string;
+    viewAllBtn?: string;
   };
+  onViewAll?: () => void;
 }
 
 export function ContactSection({
@@ -26,6 +28,7 @@ export function ContactSection({
   email,
   onDownloadResume,
   copy,
+  onViewAll,
 }: ContactSectionProps) {
   const [senderEmail, setSenderEmail] = useState("");
   const [messageBody, setMessageBody] = useState("");
@@ -46,9 +49,16 @@ export function ContactSection({
           <span className="font-editorial-mono ed-sec-kicker">{copy.sec5Kicker}</span>
           <h2 className="font-editorial-serif">{copy.sec5Title}</h2>
         </div>
-        <EditorialButton variant="solid" onClick={onDownloadResume}>
-          {copy.btnDownloadCv}
-        </EditorialButton>
+        <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+          {copy.viewAllBtn && onViewAll && (
+            <EditorialButton variant="ghost" onClick={onViewAll}>
+              {copy.viewAllBtn}
+            </EditorialButton>
+          )}
+          <EditorialButton variant="solid" onClick={onDownloadResume}>
+            {copy.btnDownloadCv}
+          </EditorialButton>
+        </div>
       </div>
 
       <div className="ed-contact-grid">

@@ -10,6 +10,12 @@ export type SectionId =
 
 export type CultureCategory = "thing" | "film" | "song";
 
+export interface ProjectCategory {
+  id: string;
+  labelId: string;
+  labelEn: string;
+}
+
 export interface PortfolioProject {
   slug: string;
   kicker: string;
@@ -19,7 +25,7 @@ export interface PortfolioProject {
   year: string;
   stack: string;
   role: string;
-  category: "python" | "kotlin";
+  category: string;
   link: string;
 }
 

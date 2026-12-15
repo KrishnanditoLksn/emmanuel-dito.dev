@@ -88,7 +88,7 @@
       "navLove": "05 / HAL FAVORIT",
       "navContact": "06 / CV & KONTAK",
       "sec1Kicker": "BAGIAN 01 // PROFIL",
-      "sec1Title": "Tentang & Cara Kerja",
+      "sec1Title": "Tentang Saya",
       "updatedDec": "UPDATE DES 2026",
       "heroHeadlineBefore": "Membuat aplikasi web & mobile yang ",
       "heroHeadlineEm": "cepat",
@@ -97,7 +97,7 @@
       "ctaProjects": "LIHAT PROYEK →",
       "ctaCv": "UNDUH CV",
       "dossierRoleLbl": "PERAN",
-      "dossierRoleVal": "IT Engineer, Backend & Mobile Dev",
+      "dossierRoleVal": "Fullstack Developer",
       "dossierStackLbl": "STACK UTAMA",
       "dossierStackVal": "Kotlin, Golang, Python, Next.js, PHP",
       "dossierLocLbl": "LOKASI",
@@ -142,9 +142,11 @@
       "footerNav": "MENU",
       "footerConnect": "TAUTAN",
       "backTop": "↑ KE ATAS",
-      "footerCopy": "© 2026 MANUEL DITO",
+      "footerCopy": "© 2026 EMMANUEL KRISHNANDITO LAKSANA",
       "mottoKicker": "KATA MUTIARA",
-      "swipeHint": "GESER KARTU ↔"
+      "swipeHint": "GESER KARTU ↔",
+      "viewAllBtn": "LIHAT SEMUA →",
+      "closeListBtn": "← KEMBALI"
     },
     "en": {
       "statusWork": "OPEN FOR WORK",
@@ -214,7 +216,9 @@
       "backTop": "↑ BACK TO TOP",
       "footerCopy": "© 2026 MANUEL DITO",
       "mottoKicker": "DAILY QUOTES",
-      "swipeHint": "SWIPE / DRAG ↔"
+      "swipeHint": "SWIPE / DRAG ↔",
+      "viewAllBtn": "VIEW ALL →",
+      "closeListBtn": "← BACK"
     }
   },
   "projects": {
@@ -782,5 +786,22 @@
         }
       ]
     }
-  }
+  },
+  "projectCategories": [
+    {
+      "id": "kotlin",
+      "labelId": "KOTLIN / MOBILE",
+      "labelEn": "KOTLIN / MOBILE"
+    },
+    {
+      "id": "python",
+      "labelId": "PYTHON / ML",
+      "labelEn": "PYTHON / ML"
+    },
+    {
+      "id": "web",
+      "labelId": "WEB",
+      "labelEn": "WEB"
+    }
+  ]
 }
