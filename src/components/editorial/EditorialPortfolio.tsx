@@ -336,7 +336,13 @@ export default function EditorialPortfolio({
             <ContactSection
               experiences={portfolioMeta.experiences}
               email={portfolioMeta.email}
-              onDownloadResume={resumeDownloader}
+              onDownloadResume={() =>
+                resumeDownloader(
+                  portfolioMeta.cvFileName,
+                  portfolioMeta.cvDownloadName,
+                  portfolioMeta.cvUpdatedAt
+                )
+              }
               copy={t as typeof editorialCopy["id"]}
               onViewAll={() => openListView("sec-contact")}
             />

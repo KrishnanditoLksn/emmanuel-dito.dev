@@ -23,15 +23,6 @@ interface ContactSectionProps {
   onViewAll?: () => void;
 }
 
-function getCompanyInitials(company: string): string {
-  const words = company
-    .replace(/^PT\.?\s+/i, "")
-    .split(/\s+/)
-    .filter(Boolean);
-  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
-  return (words[0][0] + words[1][0]).toUpperCase();
-}
-
 export function ContactSection({
   experiences,
   email,
@@ -83,27 +74,22 @@ export function ContactSection({
               const isCurrent = /present/i.test(exp.period);
               return (
                 <article key={`${exp.company}-${exp.role}`} className="ed-exp-card">
-                  <div className="ed-exp-badge" aria-hidden="true">
-                    {getCompanyInitials(exp.company)}
+                  <h3 className="ed-exp-role">{exp.role}</h3>
+                  <div className="ed-exp-company">{exp.company}</div>
+                  <div className="ed-exp-period font-editorial-mono">
+                    {isCurrent && <span className="ed-exp-present-dot" />}
+                    <span>{exp.period}</span>
                   </div>
-                  <div>
-                    <h3 className="ed-exp-role">{exp.role}</h3>
-                    <div className="ed-exp-company">{exp.company}</div>
-                    <div className="ed-exp-period font-editorial-mono">
-                      {isCurrent && <span className="ed-exp-present-dot" />}
-                      <span>{exp.period}</span>
+                  <p className="ed-exp-desc">{exp.description}</p>
+                  {exp.techStack && exp.techStack.length > 0 && (
+                    <div className="ed-exp-tags">
+                      {exp.techStack.map((tech) => (
+                        <span key={tech} className="ed-exp-tag">
+                          {tech}
+                        </span>
+                      ))}
                     </div>
-                    <p className="ed-exp-desc">{exp.description}</p>
-                    {exp.techStack && exp.techStack.length > 0 && (
-                      <div className="ed-exp-tags">
-                        {exp.techStack.map((tech) => (
-                          <span key={tech} className="ed-exp-tag">
-                            {tech}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                  </div>
+                  )}
                 </article>
               );
             })}

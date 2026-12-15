@@ -17,6 +17,9 @@ export interface PortfolioMeta {
   email: string;
   github: string;
   linkedin: string;
+  cvFileName?: string;
+  cvDownloadName?: string;
+  cvUpdatedAt?: string;
   experiences: Experience[];
 }
 
