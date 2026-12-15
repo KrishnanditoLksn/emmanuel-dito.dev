@@ -6,12 +6,15 @@ import { SectionId } from "../../domain/portfolio/entities";
 import { usePortfolioState } from "../../application/portfolio/usePortfolioState";
 import {
   cultureData,
+  customSectionsData,
   editorialArticles,
   editorialCopy,
   editorialProjects,
   editorialQuotes,
   portfolioMeta,
 } from "../../infrastructure/portfolio/portfolioRepository";
+import { SectionHeader } from "./atoms/SectionHeader";
+import sectionRegistry from "../../infrastructure/portfolio/sectionRegistry.json";
 import { resumeDownloader } from "../../helper/ResumeDownloader";
 import { Masthead } from "./molecules/Masthead";
 import { SectionNavBar } from "./molecules/SectionNavBar";
@@ -50,14 +53,12 @@ export default function EditorialPortfolio({
   const t = editorialCopy[state.lang];
   const quotes = editorialQuotes[state.lang];
 
-  const navItems: { id: SectionId; label: string }[] = [
-    { id: "sec-about", label: t.navAbout },
-    { id: "sec-projects", label: t.navProjects },
-    { id: "sec-blog", label: t.navJournal },
-    { id: "sec-skills", label: t.navSkills },
-    { id: "sec-love", label: t.navLove },
-    { id: "sec-contact", label: t.navContact },
-  ];
+  const navItems: { id: SectionId; label: string }[] = sectionRegistry
+    .filter((s) => s.enabled)
+    .map((s) => ({
+      id: s.id as SectionId,
+      label: (t as Record<string, string>)[s.navKey] ?? s.id.toUpperCase(),
+    }));
 
   return (
     <div className="ed-page">
@@ -128,6 +129,35 @@ export default function EditorialPortfolio({
               copy={t}
             />
           )}
+
+          {sectionRegistry
+            .filter(
+              (s) =>
+                s.enabled &&
+                ![
+                  "sec-about",
+                  "sec-projects",
+                  "sec-blog",
+                  "sec-skills",
+                  "sec-love",
+                  "sec-contact",
+                ].includes(s.id)
+            )
+            .map((s) => {
+              const secId = s.id as SectionId;
+              const custom = customSectionsData[state.lang]?.[s.id];
+              if (!state.isSectionVisible(secId) || !custom) return null;
+              return (
+                <section key={s.id} id={s.id} className="ed-section">
+                  <SectionHeader
+                    kicker={custom.kicker}
+                    title={custom.title}
+                    hint={custom.hint}
+                  />
+                  <p className="ed-pull-quote">{custom.body}</p>
+                </section>
+              );
+            })}
         </motion.div>
       </AnimatePresence>
 

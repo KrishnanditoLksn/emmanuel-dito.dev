@@ -77,7 +77,7 @@
   },
   "copy": {
     "id": {
-      "statusWork": "SIAP TERIMA PROYEK",
+      "statusWork": "TERBUKA UNTUK PROYEK",
       "btnShowAll": "LIHAT SEMUA",
       "btnInvert": "GANTI TEMA",
       "locationBadge": "YOGYAKARTA, ID — REMOTE",
@@ -101,7 +101,7 @@
       "dossierStackLbl": "STACK UTAMA",
       "dossierStackVal": "Kotlin, Golang, Python, Next.js, PHP",
       "dossierLocLbl": "LOKASI",
-      "dossierLocVal": "Yogyakarta, Indonesia (Siap Remote)",
+      "dossierLocVal": "Yogyakarta, Indonesia",
       "dossierMailLbl": "EMAIL",
       "sec2Kicker": "BAGIAN 02 // ARSIP",
       "sec2Title": "Proyek Pilihan",

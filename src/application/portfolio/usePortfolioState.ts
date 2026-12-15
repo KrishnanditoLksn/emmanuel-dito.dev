@@ -4,15 +4,11 @@ import { useEffect, useState } from "react";
 import { PanInfo } from "framer-motion";
 import { Lang, SectionId } from "../../domain/portfolio/entities";
 import { editorialQuotes } from "../../infrastructure/portfolio/portfolioRepository";
+import sectionRegistry from "../../infrastructure/portfolio/sectionRegistry.json";
 
-export const SECTION_ORDER: SectionId[] = [
-  "sec-about",
-  "sec-projects",
-  "sec-blog",
-  "sec-skills",
-  "sec-love",
-  "sec-contact",
-];
+export const SECTION_ORDER: SectionId[] = sectionRegistry
+  .filter((s) => s.enabled)
+  .map((s) => s.id as SectionId);
 
 export function usePortfolioState(initialSection: SectionId = "sec-about") {
   const [lang, setLang] = useState<Lang>("id");

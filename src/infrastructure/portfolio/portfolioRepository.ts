@@ -32,3 +32,19 @@ export const editorialArticles: Record<Lang, EditorialArticle[]> =
 
 export const cultureData: Record<Lang, CultureCollection> =
   contentJson.culture as Record<Lang, CultureCollection>;
+
+export interface CustomSectionContent {
+  kicker: string;
+  title: string;
+  hint: string;
+  body: string;
+}
+
+export const customSectionsData: Record<
+  Lang,
+  Record<string, CustomSectionContent>
+> =
+  ((contentJson as Record<string, unknown>).customSections as Record<
+    Lang,
+    Record<string, CustomSectionContent>
+  >) ?? { id: {}, en: {} };

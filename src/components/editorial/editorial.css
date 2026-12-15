@@ -119,13 +119,14 @@
 }
 
 .ed-reading-progress {
-  position: sticky;
-  top: 47px;
-  z-index: 49;
-  width: 100%;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
   height: 2px;
   background: transparent;
   overflow: hidden;
+  pointer-events: none;
 }
 
 .ed-reading-progress-bar {
@@ -139,6 +140,25 @@
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
+}
+
+.ed-mobile-nav-head {
+  display: none;
+}
+
+.ed-mobile-drawer {
+  display: none;
+}
+
+.ed-hamburger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  border: 1px solid var(--ink);
+  padding: 6px 12px;
+  cursor: pointer;
 }
 
 .ed-nav-tab {
@@ -1022,28 +1042,68 @@
 @media (max-width: 820px) {
   .ed-masthead {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 8px;
+    padding: 10px 0;
   }
   .ed-masthead-left {
     justify-content: space-between;
+    color: var(--muted);
+  }
+  .ed-masthead-center {
+    font-size: 26px;
+    line-height: 1;
   }
   .ed-masthead-right {
-    justify-content: flex-start;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .ed-love-col {
+    padding: 20px 0;
   }
   .ed-nav-bar {
     flex-direction: column;
     align-items: stretch;
     gap: 8px;
   }
-  .ed-nav-tabs {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-bottom: 4px;
-    -webkit-overflow-scrolling: touch;
+  .ed-nav-tabs,
+  .ed-desktop-loc {
+    display: none;
   }
-  .ed-nav-tab {
-    white-space: nowrap;
-    flex-shrink: 0;
+  .ed-mobile-nav-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .ed-mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--rule);
+    background: var(--surface);
+    margin-top: 4px;
+  }
+  .ed-mobile-drawer-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 14px;
+    border: none;
+    border-bottom: 1px solid var(--rule-soft);
+    background: transparent;
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--font-ibm-plex-mono), monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .ed-mobile-drawer-item:last-child {
+    border-bottom: none;
+  }
+  .ed-mobile-drawer-item.active {
+    background: var(--ink);
+    color: var(--bg);
   }
   .ed-about-grid,
   .ed-projects-layout,

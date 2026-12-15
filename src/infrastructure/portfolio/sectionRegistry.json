@@ -1,0 +1,8 @@
+[
+  { "id": "sec-about", "navKey": "navAbout", "enabled": true },
+  { "id": "sec-projects", "navKey": "navProjects", "enabled": true },
+  { "id": "sec-blog", "navKey": "navJournal", "enabled": true },
+  { "id": "sec-skills", "navKey": "navSkills", "enabled": true },
+  { "id": "sec-love", "navKey": "navLove", "enabled": true },
+  { "id": "sec-contact", "navKey": "navContact", "enabled": true }
+]
