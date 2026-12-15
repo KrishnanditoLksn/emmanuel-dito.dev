@@ -1,5 +1,5 @@
-import ProjectSection from "../../components/pages/project/ProjectSection";
+import EditorialPortfolio from "../../components/editorial/EditorialPortfolio";
 
 export default function ProjectsPage() {
-    return <ProjectSection />;
+  return <EditorialPortfolio initialSection="sec-projects" />;
 }

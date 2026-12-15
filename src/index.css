@@ -2,23 +2,51 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-  body {
-    @apply bg-neo-bg text-black font-body antialiased;
-  }
+:root {
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-instrument-serif: "Instrument Serif", Georgia, serif;
+  --font-ibm-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --bg: #F4F3EE;
+  --ink: #111111;
+  --muted: #5A5853;
+  --rule: #111111;
+  --rule-soft: #D0CCC3;
+  --accent: #FF3B00;
+  --surface: #EAE8E0;
 }
 
-@layer components {
-  .neo-border {
-    @apply border-2 border-black;
-  }
-  .neo-shadow {
-    @apply shadow-neo;
-  }
-  .neo-card {
-    @apply neo-border neo-shadow bg-white p-6;
-  }
-  .neo-button {
-    @apply neo-border neo-shadow px-4 py-2 font-bold transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none;
-  }
+body.night {
+  --bg: #111111;
+  --ink: #F4F3EE;
+  --muted: #A19E97;
+  --rule: #F4F3EE;
+  --rule-soft: #2B2A27;
+  --accent: #FF3B00;
+  --surface: #1A1A18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.55;
+  transition: background 0.2s ease, color 0.2s ease;
+  overflow-x: hidden;
+}
+
+.font-editorial-serif {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-weight: 400;
+}
+
+.font-editorial-mono {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
 }

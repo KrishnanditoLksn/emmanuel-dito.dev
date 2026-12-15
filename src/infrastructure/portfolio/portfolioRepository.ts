@@ -1,0 +1,34 @@
+import contentJson from "./portfolio-content.json";
+import {
+  CultureCollection,
+  EditorialArticle,
+  EditorialQuote,
+  Lang,
+  PortfolioProject,
+} from "../../domain/portfolio/entities";
+import { Experience } from "../../components/data/ResumeData";
+
+export interface PortfolioMeta {
+  brandName: string;
+  editionLabel: string;
+  email: string;
+  github: string;
+  linkedin: string;
+  experiences: Experience[];
+}
+
+export const portfolioMeta: PortfolioMeta = contentJson.meta;
+
+export const editorialQuotes: Record<Lang, EditorialQuote[]> =
+  contentJson.quotes as Record<Lang, EditorialQuote[]>;
+
+export const editorialCopy = contentJson.copy;
+
+export const editorialProjects: Record<Lang, PortfolioProject[]> =
+  contentJson.projects as Record<Lang, PortfolioProject[]>;
+
+export const editorialArticles: Record<Lang, EditorialArticle[]> =
+  contentJson.articles as Record<Lang, EditorialArticle[]>;
+
+export const cultureData: Record<Lang, CultureCollection> =
+  contentJson.culture as Record<Lang, CultureCollection>;

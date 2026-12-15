@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import EditorialPortfolio from "../components/editorial/EditorialPortfolio";
 
 export default function Home() {
-    redirect("/about");
+  return <EditorialPortfolio initialSection="sec-about" />;
 }

@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "brandName": "MANUEL DITO",
+    "editionLabel": "VOL. 04 — DAILY EDITION",
+    "email": "mrlaksana99@gmail.com",
+    "github": "github.com/KrishnanditoLksn",
+    "linkedin": "linkedin.com/in/emmanuel-krishnandito",
+    "experiences": [
+      {
+        "company": "PT Tri Usaha Sejahtera Pratama",
+        "role": "IT Engineer",
+        "period": "Present",
+        "description": "Responsible for IT infrastructure, system engineering, network operations, and troubleshooting to support enterprise business technology.",
+        "color": "bg-neo-yellow",
+        "techStack": [
+          "IT Infrastructure",
+          "System Engineering",
+          "Hardware & Network",
+          "Troubleshooting"
+        ]
+      },
+      {
+        "company": "Pijak Academy by IBM",
+        "role": "Facilitator",
+        "period": "Present",
+        "description": "Mentoring and facilitating participants in technology curriculum tracks, digital skills training, and software concepts under IBM programs.",
+        "color": "bg-neo-blue",
+        "techStack": [
+          "Mentorship",
+          "Technical Facilitation",
+          "IBM Programs",
+          "Tech Education"
+        ]
+      },
+      {
+        "company": "PT. Sistem Integrasi Medika",
+        "role": "Backend Developer Intern",
+        "period": "Mar 2026 - Present",
+        "description": "Learning advanced software development practices, contributing to real-world projects, and gaining experience in a professional software development environment.",
+        "color": "bg-neo-green",
+        "techStack": [
+          "React JS",
+          "GraphQL",
+          "Golang"
+        ]
+      },
+      {
+        "company": "PT. Kode Kolektif",
+        "role": "Software Developer Intern",
+        "period": "Sept 2025 - Dec 2025",
+        "description": "Learning advanced software development practices, contributing to real-world projects, and gaining experience in a professional software development environment.",
+        "color": "bg-neo-purple",
+        "techStack": [
+          "PHP",
+          "Laravel"
+        ]
+      },
+      {
+        "company": "Bangkit Academy 2024",
+        "role": "Mobile Development Cohort",
+        "period": " Sept 2024 - January 2025",
+        "description": "Learning advanced Android development, architectural patterns (MVVM), and cloud computing basics. Developed Culture Connect as a capstone project.",
+        "color": "bg-neo-yellow",
+        "techStack": [
+          "Android",
+          "Kotlin"
+        ]
+      },
+      {
+        "company": "Universitas Sanata Dharma",
+        "role": "Informatics Student",
+        "period": "2022 - Present",
+        "description": "Focusing on System Development, Backend technologies, and Software Engineering principles.",
+        "color": "bg-neo-blue"
+      }
+    ]
+  },
+  "copy": {
+    "id": {
+      "statusWork": "SIAP TERIMA PROYEK",
+      "btnShowAll": "LIHAT SEMUA",
+      "btnInvert": "GANTI TEMA",
+      "locationBadge": "YOGYAKARTA, ID — REMOTE",
+      "navAbout": "01 / TENTANG",
+      "navProjects": "02 / PROYEK",
+      "navJournal": "03 / CATATAN",
+      "navSkills": "04 / KEAHLIAN",
+      "navLove": "05 / HAL FAVORIT",
+      "navContact": "06 / CV & KONTAK",
+      "sec1Kicker": "BAGIAN 01 // PROFIL",
+      "sec1Title": "Tentang & Cara Kerja",
+      "updatedDec": "UPDATE DES 2026",
+      "heroHeadlineBefore": "Membuat aplikasi web & mobile yang ",
+      "heroHeadlineEm": "cepat",
+      "heroHeadlineAfter": ", rapi, dan enak dipakai.",
+      "heroQuote": "Saya Emmanuel Krishnandito (Manuel Dito), IT Engineer dan developer yang terbiasa membangun sistem dari awal—mulai dari backend API, aplikasi Android Kotlin, sampai infrastruktur server.",
+      "ctaProjects": "LIHAT PROYEK →",
+      "ctaCv": "UNDUH CV",
+      "dossierRoleLbl": "PERAN",
+      "dossierRoleVal": "IT Engineer, Backend & Mobile Dev",
+      "dossierStackLbl": "STACK UTAMA",
+      "dossierStackVal": "Kotlin, Golang, Python, Next.js, PHP",
+      "dossierLocLbl": "LOKASI",
+      "dossierLocVal": "Yogyakarta, Indonesia (Siap Remote)",
+      "dossierMailLbl": "EMAIL",
+      "sec2Kicker": "BAGIAN 02 // ARSIP",
+      "sec2Title": "Proyek Pilihan",
+      "sec2Hint": "KLIK PROYEK UNTUK DETAIL",
+      "filterAll": "SEMUA [04]",
+      "filterKotlin": "KOTLIN / MOBILE",
+      "filterPython": "PYTHON / ML",
+      "specYear": "TAHUN",
+      "specStack": "TEKNOLOGI",
+      "specRole": "PERAN",
+      "btnOpenRepo": "BUKA REPOSITORY ↗",
+      "sec3Kicker": "BAGIAN 03 // TULISAN",
+      "sec3Title": "Catatan Kerja",
+      "sec3Hint": "KLIK JUDUL UNTUK BACA",
+      "readMore": "BACA →",
+      "backJournal": "← KEMBALI",
+      "tocHeading": "DAFTAR ISI",
+      "sec4Kicker": "BAGIAN 04 // ALAT KERJA",
+      "sec4Title": "Kemampuan Teknis",
+      "sec4Hint": "YANG DIPAKAI SEHARI-HARI",
+      "cap0Title": "Bahasa Pemrograman",
+      "cap0Body": "Sehari-hari saya banyak menulis Kotlin untuk aplikasi Android serta Golang dan PHP saat mengerjakan layanan backend. Untuk urusan machine learning dan skrip olah data, Python jadi pilihan utama bersama TypeScript untuk web.",
+      "cap1Title": "Framework & Arsitektur",
+      "cap1Body": "Di sisi mobile saya terbiasa memakai Android SDK dengan pola MVVM, Retrofit, dan TensorFlow Lite. Untuk web dan API, saya memakai React, Next.js, Laravel, serta GraphQL agar alur data tetap rapi.",
+      "cap2Title": "Infrastruktur & Server",
+      "cap2Body": "Sebagai IT Engineer, saya juga menangani operasi jaringan, troubleshooting hardware, dan setup server Linux. Aplikasi dibungkus dengan Docker atau Firebase supaya proses rilis ke produksi tetap aman.",
+      "sec5Kicker": "BAGIAN 06 // DOKUMEN & KONTAK",
+      "sec5Title": "CV & Kontak",
+      "btnDownloadCv": "⬇ UNDUH CV.PDF",
+      "expTimeline": "RIWAYAT KERJA & PENDIDIKAN",
+      "sendMsgTitle": "KIRIM PESAN",
+      "lblEmail": "EMAIL ANDA",
+      "lblMessage": "PESAN",
+      "btnTransmit": "KIRIM →",
+      "msgPlaceholder": "Ceritakan singkat soal proyek atau kerja sama yang Anda cari...",
+      "sentNotice": "Aplikasi email Anda siap dibuka untuk mengirim pesan ke mrlaksana99@gmail.com.",
+      "footerTagline": "Portofolio dan catatan kerja Emmanuel Krishnandito—dibuat ringan, jelas, dan langsung ke intinya.",
+      "footerNav": "MENU",
+      "footerConnect": "TAUTAN",
+      "backTop": "↑ KE ATAS",
+      "footerCopy": "© 2026 MANUEL DITO",
+      "mottoKicker": "KATA MUTIARA",
+      "swipeHint": "GESER KARTU ↔"
+    },
+    "en": {
+      "statusWork": "OPEN FOR WORK",
+      "btnShowAll": "SHOW ALL",
+      "btnInvert": "THEME",
+      "locationBadge": "YOGYAKARTA, ID — REMOTE",
+      "navAbout": "01 / ABOUT",
+      "navProjects": "02 / PROJECTS",
+      "navJournal": "03 / NOTES",
+      "navSkills": "04 / SKILLS",
+      "navLove": "05 / THINGS I LOVE",
+      "navContact": "06 / CV & CONTACT",
+      "sec1Kicker": "SECTION 01 // PROFILE",
+      "sec1Title": "About & How I Work",
+      "updatedDec": "UPDATED DEC 2026",
+      "heroHeadlineBefore": "Building ",
+      "heroHeadlineEm": "fast",
+      "heroHeadlineAfter": ", reliable web & mobile software.",
+      "heroQuote": "I am Emmanuel Krishnandito (Manuel Dito), an IT Engineer and developer focused on taking products from idea to production—covering backend APIs, Kotlin Android apps, and server operations.",
+      "ctaProjects": "SEE PROJECTS →",
+      "ctaCv": "DOWNLOAD CV",
+      "dossierRoleLbl": "ROLE",
+      "dossierRoleVal": "IT Engineer, Backend & Mobile Dev",
+      "dossierStackLbl": "CORE STACK",
+      "dossierStackVal": "Kotlin, Golang, Python, Next.js, PHP",
+      "dossierLocLbl": "LOCATION",
+      "dossierLocVal": "Yogyakarta, Indonesia (Remote Ready)",
+      "dossierMailLbl": "EMAIL",
+      "sec2Kicker": "SECTION 02 // ARCHIVE",
+      "sec2Title": "Selected Projects",
+      "sec2Hint": "CLICK A PROJECT FOR DETAILS",
+      "filterAll": "ALL [04]",
+      "filterKotlin": "KOTLIN / MOBILE",
+      "filterPython": "PYTHON / ML",
+      "specYear": "YEAR",
+      "specStack": "TECH STACK",
+      "specRole": "ROLE",
+      "btnOpenRepo": "OPEN REPOSITORY ↗",
+      "sec3Kicker": "SECTION 03 // WRITING",
+      "sec3Title": "Work Notes",
+      "sec3Hint": "CLICK AN ARTICLE TO READ",
+      "readMore": "READ →",
+      "backJournal": "← BACK",
+      "tocHeading": "CONTENTS",
+      "sec4Kicker": "SECTION 04 // TOOLKIT",
+      "sec4Title": "Technical Skills",
+      "sec4Hint": "DAILY DRIVERS",
+      "cap0Title": "Languages",
+      "cap0Body": "Most of my day-to-day code is written in Kotlin for Android apps, alongside Golang and PHP for backend services. For machine learning and data scripts I reach for Python, paired with TypeScript on the web.",
+      "cap1Title": "Frameworks & Architecture",
+      "cap1Body": "On mobile I build with the Android SDK, MVVM, Retrofit, and TensorFlow Lite. For web and APIs, I work with React, Next.js, Laravel, and GraphQL to keep data flows predictable.",
+      "cap2Title": "Infrastructure & Ops",
+      "cap2Body": "Working as an IT Engineer keeps me close to network operations, hardware troubleshooting, and Linux servers. Apps are packaged with Docker or Firebase for dependable deployments.",
+      "sec5Kicker": "SECTION 06 // RESUME & CONTACT",
+      "sec5Title": "CV & Contact",
+      "btnDownloadCv": "⬇ DOWNLOAD CV.PDF",
+      "expTimeline": "WORK & EDUCATION",
+      "sendMsgTitle": "SEND A MESSAGE",
+      "lblEmail": "YOUR EMAIL",
+      "lblMessage": "MESSAGE",
+      "btnTransmit": "SEND →",
+      "msgPlaceholder": "Tell me a bit about your project or what we could build together...",
+      "sentNotice": "Ready to open your email client to message mrlaksana99@gmail.com.",
+      "footerTagline": "Portfolio and engineering notes by Emmanuel Krishnandito—kept light, readable, and straight to the point.",
+      "footerNav": "MENU",
+      "footerConnect": "LINKS",
+      "backTop": "↑ BACK TO TOP",
+      "footerCopy": "© 2026 MANUEL DITO",
+      "mottoKicker": "DAILY QUOTES",
+      "swipeHint": "SWIPE / DRAG ↔"
+    }
+  },
+  "projects": {
+    "id": [
+      {
+        "slug": "arxi-vinder",
+        "kicker": "PROYEK // 01",
+        "title": "Arxi.vinder",
+        "subtitle": "Sistem Rekomendasi Paper ArXiv",
+        "desc": "Sistem rekomendasi jurnal ilmiah berbasis Python yang memadukan algoritma Upper Confidence Bound (UCB) dan Content-Based Filtering agar peneliti lebih cepat menemukan paper relevan tanpa terjebak topik yang itu-itu saja.",
+        "year": "2025",
+        "stack": "Python, Machine Learning, UCB, NLP",
+        "role": "ML & Backend Developer",
+        "category": "python",
+        "link": "https://github.com/arxi-vinder/arxiv_mobile"
+      },
+      {
+        "slug": "ascipleus-cancer-detection",
+        "kicker": "PROYEK // 02",
+        "title": "Ascipleus Cancer Detection",
+        "subtitle": "Deteksi Dini Lesi Kulit di Android",
+        "desc": "Aplikasi Android untuk membantu deteksi dini kanker kulit. Pengguna cukup mengunggah foto lesi kulit untuk melihat hasil klasifikasi gambar beserta skor kepercayaannya langsung di perangkat.",
+        "year": "2025",
+        "stack": "Kotlin, TensorFlow Lite, Android SDK",
+        "role": "Mobile & ML Engineer",
+        "category": "kotlin",
+        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection"
+      },
+      {
+        "slug": "culture-connect",
+        "kicker": "PROYEK // 03",
+        "title": "Culture Connect",
+        "subtitle": "Capstone Bangkit Academy 2024",
+        "desc": "Aplikasi rekomendasi kafe berbasis analisis mood pengguna. Menggabungkan machine learning untuk membaca suasana hati dengan Google Maps API untuk menyarankan tempat nongkrong lokal yang pas.",
+        "year": "2024",
+        "stack": "Kotlin, Retrofit, Google Maps API",
+        "role": "Mobile Development Cohort",
+        "category": "kotlin",
+        "link": "https://github.com/CultureConnect2024/CultureConnect-MD"
+      },
+      {
+        "slug": "ceritain-cerita",
+        "kicker": "PROYEK // 04",
+        "title": "Certain Cerita App",
+        "subtitle": "Platform Berbagi Cerita Komunitas",
+        "desc": "Aplikasi Android yang dibangun dalam 1 bulan untuk membaca dan mengunggah cerita komunitas. Dilengkapi autentikasi pengguna serta penyimpanan data real-time memakai Firebase dan pola MVVM.",
+        "year": "2024",
+        "stack": "Kotlin, Firebase Auth, Firestore, MVVM",
+        "role": "Android Developer",
+        "category": "kotlin",
+        "link": "https://github.com/KrishnanditoLksn/CeritainCerita"
+      }
+    ],
+    "en": [
+      {
+        "slug": "arxi-vinder",
+        "kicker": "PROJECT // 01",
+        "title": "Arxi.vinder",
+        "subtitle": "ArXiv Research Paper Recommender",
+        "desc": "A Python paper recommender combining Upper Confidence Bound (UCB) with Content-Based Filtering so researchers can surface relevant ArXiv papers without getting stuck in narrow loops.",
+        "year": "2025",
+        "stack": "Python, Machine Learning, UCB, NLP",
+        "role": "ML & Backend Developer",
+        "category": "python",
+        "link": "https://github.com/arxi-vinder/arxiv_mobile"
+      },
+      {
+        "slug": "ascipleus-cancer-detection",
+        "kicker": "PROJECT // 02",
+        "title": "Ascipleus Cancer Detection",
+        "subtitle": "On-Device Skin Lesion Screening",
+        "desc": "An Android app built to support early skin cancer screening. Users upload a lesion photo and get an image classification prediction alongside a confidence score right on their phone.",
+        "year": "2025",
+        "stack": "Kotlin, TensorFlow Lite, Android SDK",
+        "role": "Mobile & ML Engineer",
+        "category": "kotlin",
+        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection"
+      },
+      {
+        "slug": "culture-connect",
+        "kicker": "PROJECT // 03",
+        "title": "Culture Connect",
+        "subtitle": "Bangkit Academy 2024 Capstone",
+        "desc": "A mood-based cafe discovery app. It pairs sentiment analysis with the Google Maps API to match local spots to how the user is feeling.",
+        "year": "2024",
+        "stack": "Kotlin, Retrofit, Google Maps API",
+        "role": "Mobile Development Cohort",
+        "category": "kotlin",
+        "link": "https://github.com/CultureConnect2024/CultureConnect-MD"
+      },
+      {
+        "slug": "ceritain-cerita",
+        "kicker": "PROJECT // 04",
+        "title": "Certain Cerita App",
+        "subtitle": "Community Story-Sharing App",
+        "desc": "Built in one month, this Android app lets readers browse and publish community stories with Firebase authentication, Firestore storage, and clean MVVM architecture.",
+        "year": "2024",
+        "stack": "Kotlin, Firebase Auth, Firestore, MVVM",
+        "role": "Android Developer",
+        "category": "kotlin",
+        "link": "https://github.com/KrishnanditoLksn/CeritainCerita"
+      }
+    ]
+  },
+  "articles": {
+    "id": [
+      {
+        "meta": "CATATAN 01 • 12 DES 2026 • 6 MENIT BACA",
+        "title": "Menjaga Skema Prisma Tetap Rapi",
+        "summary": "Kebiasaan kecil soal relasi database, index, dan cara migrasi yang aman biar tidak bikin panik di server produksi.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Kenapa Aturan Database Perlu Ketat",
+            "body": "Bug yang paling sering bikin pusing di aplikasi web biasanya muncul karena data di API dan database tidak sinkron. Menaruh aturan langsung di PostgreSQL lewat Prisma membantu menyaring data aneh sebelum sampai ke layar pengguna."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. Soal Index dan Relasi",
+            "body": "Biasakan pasang @@index di kolom foreign key serta field yang sering dipakai untuk filter. Query bakal tetap enteng meskipun isi tabelnya sudah mulai penuh.",
+            "code": "model Project {\n  id        String   @id @default(cuid())\n  slug      String   @unique\n  published Boolean  @default(false)\n  @@index([published, createdAt])\n}"
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Cara Aman Migrasi di Server",
+            "body": "Kalau ada perubahan yang menghapus kolom lama, kerjakan dalam dua langkah. Tambah kolom baru dan pindahkan datanya dulu, baru hapus kolom lama setelah semua container aplikasi selesai diperbarui."
+          }
+        ]
+      },
+      {
+        "meta": "CATATAN 02 • 28 NOV 2026 • 5 MENIT BACA",
+        "title": "Kenapa Desain Web Buatan AI Terlihat Sama",
+        "summary": "Mengurangi hiasan berlebihan dan merapikan tipografi justru bikin portofolio terasa lebih jujur dan enak dibaca.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Pola yang Terlalu Sering Diulang",
+            "body": "Banyak portofolio instan memakai resep yang persis sama: kartu warna mencolok, bayangan hitam tebal, dan font yang itu-itu lagi. Begitu dibuka, orang langsung menebak kalau halaman itu hasil template."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. Cukup Garis 1px dan Huruf yang Jelas",
+            "body": "Menurunkan tebal garis ke 1px dan membatasi warna ke latar kertas, tinta gelap, plus satu warna aksen langsung mengubah suasana. Pembaca jadi lebih fokus ke isi daripada hiasannya."
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Biarkan Proyeknya yang Bercerita",
+            "body": "Recruiter maupun sesama developer datang untuk melihat cara Anda memecahkan masalah. Desain yang bagus tidak menutupi isi, tapi membantu tulisan dan studi kasus lebih gampang dicerna."
+          }
+        ]
+      },
+      {
+        "meta": "CATATAN 03 • 19 OKT 2026 • 8 MENIT BACA",
+        "title": "Deploy Docker Tanpa Bikin Web Mati",
+        "summary": "Cara ringkas mengatur Dockerfile multi-stage, healthcheck, dan reverse proxy untuk aplikasi full-stack.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Mengecilkan Image Next.js",
+            "body": "Mengaktifkan output standalone di next.config.mjs bisa memangkas ukuran image dari lebih dari 1GB jadi di bawah 180MB. Proses kirim ke server dan restart pun jauh lebih singkat."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. Cek Kesehatan Container",
+            "body": "Pastikan reverse proxy baru memindahkan trafik setelah endpoint /api/health membalas status 200 OK, jadi pengunjung tidak sempat melihat halaman error.",
+            "code": "HEALTHCHECK --interval=15s --timeout=3s \\\n  CMD wget -qO- http://localhost:3000/api/health || exit 1"
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Mengatur Layanan Lewat Compose",
+            "body": "Menyatukan container aplikasi, PostgreSQL, dan reverse proxy dalam satu jaringan internal membuat port database tetap aman sekaligus gampang di-rollback kalau ada masalah."
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "meta": "NOTE 01 • DEC 12, 2026 • 6 MIN READ",
+        "title": "Keeping Prisma Schemas Clean",
+        "summary": "Practical habits for database relations, indexes, and safe migrations that will not break production.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Why Strict Rules Help",
+            "body": "Some of the most frustrating bugs in web apps happen when API code and database tables drift apart. Enforcing constraints directly in PostgreSQL through Prisma catches bad data before it ever reaches the screen."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. Indexes and Clear Relations",
+            "body": "Make it a habit to place @@index on foreign keys and columns you filter often. Queries stay snappy even as tables grow.",
+            "code": "model Project {\n  id        String   @id @default(cuid())\n  slug      String   @unique\n  published Boolean  @default(false)\n  @@index([published, createdAt])\n}"
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Safe Production Migrations",
+            "body": "Split breaking changes into two steps. Add the new column and backfill existing rows first, then drop the old column once every app container has updated."
+          }
+        ]
+      },
+      {
+        "meta": "NOTE 02 • NOV 28, 2026 • 5 MIN READ",
+        "title": "Why Most AI-Generated UIs Look the Same",
+        "summary": "Trimming heavy shadows and letting clean typography breathe makes a developer portfolio feel far more genuine.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Repeating the Same Recipe",
+            "body": "Plenty of quick-generated portfolios lean on identical tricks: loud neon cards, chunky black shadows, and the same fonts. Visitors can spot the template within seconds."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. 1px Lines and Honest Type",
+            "body": "Dropping borders down to 1px and sticking to paper, dark ink, and one accent color changes the tone right away. Readers pay attention to the words instead of the decoration."
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Let the Work Lead",
+            "body": "Recruiters and engineers visit to see how you solve problems. Good layout stays out of the way so your writing and case studies are effortless to read."
+          }
+        ]
+      },
+      {
+        "meta": "NOTE 03 • OCT 19, 2026 • 8 MIN READ",
+        "title": "Docker Deploys Without Downtime",
+        "summary": "A straightforward setup for multi-stage Dockerfiles, healthchecks, and reverse proxies.",
+        "sections": [
+          {
+            "id": "art-s1",
+            "heading": "01. Shrinking the Next.js Image",
+            "body": "Turning on standalone output in next.config.mjs trims production images from over 1GB down to under 180MB, making server pulls and restarts noticeably quicker."
+          },
+          {
+            "id": "art-s2",
+            "heading": "02. Healthchecks Before Switching Traffic",
+            "body": "Have your reverse proxy wait for a 200 OK from /api/health before sending visitors to the new container.",
+            "code": "HEALTHCHECK --interval=15s --timeout=3s \\\n  CMD wget -qO- http://localhost:3000/api/health || exit 1"
+          },
+          {
+            "id": "art-s3",
+            "heading": "03. Keeping Services Tidy with Compose",
+            "body": "Running the app, PostgreSQL, and proxy on one internal network keeps database ports private and makes rolling back a bad release straightforward."
+          }
+        ]
+      }
+    ]
+  },
+  "quotes": {
+    "id": [
+      {
+        "text": "Do what you love.",
+        "author": "Motto // 01"
+      },
+      {
+        "text": "Kesederhanaan adalah kecanggihan yang paling sulit dicapai.",
+        "author": "Leonardo da Vinci"
+      },
+      {
+        "text": "Kode yang baik dibaca seperti prosa yang rapi, bukan teka-teki.",
+        "author": "Prinsip Engineering"
+      },
+      {
+        "text": "Mulailah dari yang kecil, kirim lebih cepat, lalu perbaiki terus.",
+        "author": "Catatan Kerja"
+      },
+      {
+        "text": "Kualitas bukan kebetulan; ia lahir dari perhatian pada detail kecil.",
+        "author": "John Ruskin"
+      },
+      {
+        "text": "Buat sistemnya bekerja dulu, buat rapi, baru buat cepat.",
+        "author": "Kent Beck"
+      },
+      {
+        "text": "Desain yang jujur tidak berteriak—ia membiarkan isinya berbicara.",
+        "author": "Prinsip Swiss"
+      },
+      {
+        "text": "Belajar paling efektif terjadi saat kita membangun sesuatu yang nyata.",
+        "author": "Catatan Developer"
+      },
+      {
+        "text": "Konsistensi mengalahkan intensitas dalam jangka panjang.",
+        "author": "Prinsip Kerja"
+      },
+      {
+        "text": "Bangun hal yang bermanfaat, dan nikmati proses merancangnya.",
+        "author": "Manuel Dito"
+      }
+    ],
+    "en": [
+      {
+        "text": "Do what you love.",
+        "author": "Motto // 01"
+      },
+      {
+        "text": "Simplicity is the ultimate sophistication.",
+        "author": "Leonardo da Vinci"
+      },
+      {
+        "text": "Good code reads like clean prose, not a puzzle.",
+        "author": "Engineering Principle"
+      },
+      {
+        "text": "Start small, ship early, and keep refining.",
+        "author": "Work Note"
+      },
+      {
+        "text": "Quality is never an accident; it is the result of careful effort.",
+        "author": "John Ruskin"
+      },
+      {
+        "text": "Make it work, make it right, make it fast.",
+        "author": "Kent Beck"
+      },
+      {
+        "text": "Honest design does not shout—it lets the content speak.",
+        "author": "Swiss Principle"
+      },
+      {
+        "text": "The best way to learn is to build something real.",
+        "author": "Developer Note"
+      },
+      {
+        "text": "Consistency beats intensity over the long run.",
+        "author": "Work Principle"
+      },
+      {
+        "text": "Build things that matter, and enjoy the craft along the way.",
+        "author": "Manuel Dito"
+      }
+    ]
+  },
+  "culture": {
+    "id": {
+      "kicker": "BAGIAN 05 // DI LUAR KODE",
+      "c1Title": "Hal yang Saya Suka",
+      "c2Title": "Film Favorit",
+      "c3Title": "Lagu Favorit",
+      "hint": "KLIK POIN 1, 2, ATAU 3 UNTUK DETAIL",
+      "filmNote": "KLIK UNTUK BACA ULASAN",
+      "boxSong": "LIRIK YANG PALING MENGENA",
+      "boxFilm": "ADEGAN / KUTIPAN BERKESAN",
+      "boxThing": "KENAPA INI PENTING",
+      "things": [
+        {
+          "title": "Kopi Hitam & Ngoding Pagi",
+          "subtitle": "Waktu paling tenang sebelum notifikasi mulai masuk.",
+          "meta": "RITUAL PAGI // 06:00 WIB",
+          "philosophy": "Dua jam pertama di pagi hari sebelum chat kantor ramai adalah momen terbaik untuk menyelesaikan logika yang rumit tanpa terputus.",
+          "quote": "“Pikiran yang jernih lahir dari pagi yang tidak terburu-buru.”",
+          "note": "Secangkir kopi hitam tanpa gula sudah cukup jadi tanda dimulainya sesi fokus."
+        },
+        {
+          "title": "Tipografi Koran & Majalah",
+          "subtitle": "Huruf yang rapi bikin betah membaca tulisan panjang.",
+          "meta": "DESAIN // PRINT & EDITORIAL",
+          "philosophy": "Desain web yang bagus tidak harus penuh efek. Mengatur jarak baris, ukuran huruf, dan batas garis 1px sering kali jauh lebih efektif.",
+          "quote": "“Tipografi yang baik terasa seperti udara—baru terasa penting saat kualitasnya buruk.”",
+          "note": "Terinspirasi dari tata letak koran klasik dan majalah independen."
+        },
+        {
+          "title": "Keyboard Mekanikal Tactile",
+          "subtitle": "Suara ketikan yang pas bikin kerja berjam-jam tetap nyaman.",
+          "meta": "HARDWARE // WORKSPACE",
+          "philosophy": "Karena hampir separuh hari dihabiskan mengetik kode dan catatan, alat kerja yang nyaman secara fisik langsung memengaruhi mood bekerja.",
+          "quote": "“Alat kerja yang tepat membuat pekerjaan berat terasa lebih ringan.”",
+          "note": "Switch tactile ringan dengan keycaps warna netral."
+        },
+        {
+          "title": "Merapikan Sistem yang Berantakan",
+          "subtitle": "Kepuasan tersendiri saat bug ketemu dan kode jadi bersih.",
+          "meta": "CRAFT // REFACTORING",
+          "philosophy": "Ada rasa lega saat alur API yang awalnya ruwet berhasil disederhanakan jadi beberapa fungsi yang gampang dibaca orang lain.",
+          "quote": "“Kode yang rapi adalah bentuk rasa hormat ke diri sendiri di masa depan.”",
+          "note": "Berlaku di backend, database schema, sampai urusan kabel server."
+        }
+      ],
+      "films": [
+        {
+          "title": "Interstellar",
+          "subtitle": "Christopher Nolan • 2014",
+          "meta": "SCI-FI / DRAMA • 169 MIN",
+          "philosophy": "Meski berlatar lubang hitam dan relativitas waktu, inti film ini tetap soal janji seorang ayah kepada anaknya. Sains yang megah dipakai untuk memperkuat emosi.",
+          "quote": "“Love is the one thing we’re capable of perceiving that transcends dimensions of time and space.”",
+          "note": "Skoring organ dari Hans Zimmer selalu berhasil bikin merinding."
+        },
+        {
+          "title": "The Secret Life of Walter Mitty",
+          "subtitle": "Ben Stiller • 2013",
+          "meta": "ADVENTURE / DRAMA • 114 MIN",
+          "philosophy": "Film pengingat supaya tidak cuma sibuk melamun di depan layar, tapi berani melangkah keluar dan mengalami hidup secara langsung.",
+          "quote": "“To see the world, things dangerous to come to, to see behind walls, to draw closer.”",
+          "note": "Salah satu film yang paling enak ditonton ulang saat lagi jenuh."
+        },
+        {
+          "title": "Whiplash",
+          "subtitle": "Damien Chazelle • 2014",
+          "meta": "DRAMA / MUSIC • 106 MIN",
+          "philosophy": "Menggambarkan batas tipis antara ambisi mengejar kesempurnaan dan obsesi yang merusak diri sendiri. Ritme editingnya terasa seperti ketukan drum.",
+          "quote": "“There are no two words in the English language more harmful than ‘good job’.”",
+          "note": "Mengajarkan soal dedikasi, sekaligus pengingat untuk tetap tahu batas."
+        },
+        {
+          "title": "Spirited Away",
+          "subtitle": "Hayao Miyazaki • 2001",
+          "meta": "ANIMATION / FANTASY • 125 MIN",
+          "philosophy": "Cerita tentang anak kecil yang dipaksa dewasa lebih cepat lewat kerja keras dan keberanian mempertahankan jati dirinya.",
+          "quote": "“Once you’ve met someone, you never really forget them.”",
+          "note": "Detail animasi dan keheningan adegan keretanya tidak pernah tergantikan."
+        }
+      ],
+      "songs": [
+        {
+          "title": "Vienna",
+          "subtitle": "Billy Joel",
+          "duration": "03:34",
+          "meta": "BILLY JOEL • 1977 • THE STRANGER",
+          "philosophy": "Lagu ini menampar kebiasaan anak muda yang terlalu terburu-buru ingin sukses di usia 20-an. Billy Joel mengingatkan bahwa hidup bukan lomba lari cepat—pelan-pelan saja, kota tujuanmu tetap menunggu.",
+          "quote": "“Slow down, you’re doing fine. You can’t be everything you wanna be before your time.”",
+          "note": "Selalu jadi lagu penenang setiap kali merasa tertinggal oleh target sendiri."
+        },
+        {
+          "title": "Space Song",
+          "subtitle": "Beach House",
+          "duration": "05:20",
+          "meta": "BEACH HOUSE • 2015 • DEPRESSION CHERRY",
+          "philosophy": "Tentang menerima hal-hal yang tidak bisa kita kendalikan—perasaan jatuh cinta, jarak, atau fase hidup yang perlahan menjauh tanpa perlu dipaksakan.",
+          "quote": "“Fall back into place, fall back into place.”",
+          "note": "Enak sekali diputar saat ngoding larut malam dalam suasana sunyi."
+        },
+        {
+          "title": "Nights",
+          "subtitle": "Frank Ocean",
+          "duration": "05:07",
+          "meta": "FRANK OCEAN • 2016 • BLONDE",
+          "philosophy": "Menangkap kontras antara kerja keras siang hari yang melelahkan dan kebebasan pikiran di malam hari. Perubahan beat di tengah lagu terasa seperti pergantian babak hidup.",
+          "quote": "“Every night fucks every day up, every day patches the night up.”",
+          "note": "Transisi beat di menit 3:30 masih jadi salah satu momen terbaik di musik modern."
+        },
+        {
+          "title": "Pelangi di Matamu",
+          "subtitle": "Jamrud",
+          "duration": "04:08",
+          "meta": "JAMRUD • 2000 • NINGRAT",
+          "philosophy": "Kejujuran sederhana saat kehabisan kata-kata untuk memuji seseorang. Tidak perlu metafora rumit—cukup mengakui perasaan apa adanya.",
+          "quote": "“Ada yang lain di senyummu, yang membuat lidahku gugup tak bergerak.”",
+          "note": "Klasik rock Indonesia yang selalu membawa nostalgia hangat."
+        }
+      ]
+    },
+    "en": {
+      "kicker": "SECTION 05 // OFF THE CLOCK",
+      "c1Title": "Things I Love",
+      "c2Title": "Favorite Films",
+      "c3Title": "Favorite Songs",
+      "hint": "CLICK POINT 1, 2, OR 3 FOR DETAILS",
+      "filmNote": "CLICK TO READ REVIEW",
+      "boxSong": "LYRICS THAT HIT HARDEST",
+      "boxFilm": "MEMORABLE LINE",
+      "boxThing": "WHY IT MATTERS",
+      "things": [
+        {
+          "title": "Black Coffee & Morning Code",
+          "subtitle": "Quiet focus hours before the day gets noisy.",
+          "meta": "MORNING RITUAL // 06:00 AM",
+          "philosophy": "The first two hours before chat notifications pile up are the best window for solving tough logic cleanly.",
+          "quote": "“Clear thinking starts with an unhurried morning.”",
+          "note": "One cup of black coffee marks the start of deep work."
+        },
+        {
+          "title": "Print & Magazine Typography",
+          "subtitle": "Clean type makes long-form reading effortless.",
+          "meta": "DESIGN // EDITORIAL PRINT",
+          "philosophy": "Good web design does not need flashy effects. Careful line height, type contrast, and 1px rules carry far more weight.",
+          "quote": "“Good typography is like air—you only notice it when it is bad.”",
+          "note": "Inspired by classic newspapers and independent print zines."
+        },
+        {
+          "title": "Tactile Mechanical Keyboards",
+          "subtitle": "Good key feel makes long coding sessions enjoyable.",
+          "meta": "HARDWARE // WORKSPACE",
+          "philosophy": "When half the day is spent writing code and notes, comfortable physical tools directly shape your focus.",
+          "quote": "“The right tools make heavy work feel lighter.”",
+          "note": "Light tactile switches with muted keycaps."
+        },
+        {
+          "title": "Untangling Messy Systems",
+          "subtitle": "Nothing beats turning a flaky bug into clean logic.",
+          "meta": "CRAFT // REFACTORING",
+          "philosophy": "There is quiet satisfaction in simplifying a tangled API flow into a few functions anyone on the team can read.",
+          "quote": "“Clean code is respect paid to your future self.”",
+          "note": "Applies equally to backend code, schemas, and server cables."
+        }
+      ],
+      "films": [
+        {
+          "title": "Interstellar",
+          "subtitle": "Christopher Nolan • 2014",
+          "meta": "SCI-FI / DRAMA • 169 MIN",
+          "philosophy": "Beneath black holes and time dilation, the film is really about a father keeping a promise to his daughter.",
+          "quote": "“Love is the one thing we’re capable of perceiving that transcends dimensions of time and space.”",
+          "note": "Hans Zimmer’s organ score still hits every single time."
+        },
+        {
+          "title": "The Secret Life of Walter Mitty",
+          "subtitle": "Ben Stiller • 2013",
+          "meta": "ADVENTURE / DRAMA • 114 MIN",
+          "philosophy": "A steady reminder not to spend life daydreaming behind a desk, and to actually step out and live it.",
+          "quote": "“To see the world, things dangerous to come to, to see behind walls, to draw closer.”",
+          "note": "My go-to comfort rewatch whenever routine feels stale."
+        },
+        {
+          "title": "Whiplash",
+          "subtitle": "Damien Chazelle • 2014",
+          "meta": "DRAMA / MUSIC • 106 MIN",
+          "philosophy": "Captures the razor-thin line between chasing greatness and letting obsession burn you out.",
+          "quote": "“There are no two words in the English language more harmful than ‘good job’.”",
+          "note": "Incredible editing rhythm—feels like a drum solo from start to finish."
+        },
+        {
+          "title": "Spirited Away",
+          "subtitle": "Hayao Miyazaki • 2001",
+          "meta": "ANIMATION / FANTASY • 125 MIN",
+          "philosophy": "A story about growing up fast through honest work and holding onto who you are.",
+          "quote": "“Once you’ve met someone, you never really forget them.”",
+          "note": "The quiet train scene remains one of the finest moments in animation."
+        }
+      ],
+      "songs": [
+        {
+          "title": "Vienna",
+          "subtitle": "Billy Joel",
+          "duration": "03:34",
+          "meta": "BILLY JOEL • 1977 • THE STRANGER",
+          "philosophy": "A gentle check on the pressure to have everything figured out in your twenties. Life is not a sprint—your goals are not going anywhere.",
+          "quote": "“Slow down, you’re doing fine. You can’t be everything you wanna be before your time.”",
+          "note": "Always my reset track whenever I feel behind on my own timeline."
+        },
+        {
+          "title": "Space Song",
+          "subtitle": "Beach House",
+          "duration": "05:20",
+          "meta": "BEACH HOUSE • 2015 • DEPRESSION CHERRY",
+          "philosophy": "About accepting things beyond your control—distance, timing, and letting moments settle naturally.",
+          "quote": "“Fall back into place, fall back into place.”",
+          "note": "Ideal late-night coding soundtrack."
+        },
+        {
+          "title": "Nights",
+          "subtitle": "Frank Ocean",
+          "duration": "05:07",
+          "meta": "FRANK OCEAN • 2016 • BLONDE",
+          "philosophy": "Mirrors the split between exhausting daytime grind and quiet late-night reflection, anchored by its famous mid-song beat switch.",
+          "quote": "“Every night fucks every day up, every day patches the night up.”",
+          "note": "The beat switch at 3:30 never gets old."
+        },
+        {
+          "title": "Pelangi di Matamu",
+          "subtitle": "Jamrud",
+          "duration": "04:08",
+          "meta": "JAMRUD • 2000 • NINGRAT",
+          "philosophy": "Simple honesty when you run out of fancy words to praise someone you admire.",
+          "quote": "“Ada yang lain di senyummu, yang membuat lidahku gugup tak bergerak.”",
+          "note": "An Indonesian rock classic full of warm nostalgia."
+        }
+      ]
+    }
+  }
+}

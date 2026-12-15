@@ -1,5 +1,5 @@
-import ResumePageContent from "../../components/pages/resume/ResumePage";
+import EditorialPortfolio from "../../components/editorial/EditorialPortfolio";
 
 export default function ResumePage() {
-    return <ResumePageContent />;
+  return <EditorialPortfolio initialSection="sec-contact" />;
 }

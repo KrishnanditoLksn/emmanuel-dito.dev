@@ -1,11 +1,5 @@
-import About from "../../components/About";
-import DescriptionSection from "../../components/pages/section/DescriptionSection";
+import EditorialPortfolio from "../../components/editorial/EditorialPortfolio";
 
 export default function AboutPage() {
-    return (
-        <>
-            <About />
-            <DescriptionSection />
-        </>
-    );
+  return <EditorialPortfolio initialSection="sec-about" />;
 }

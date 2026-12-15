@@ -1,5 +1,5 @@
-import Skills from "../../components/Skills";
+import EditorialPortfolio from "../../components/editorial/EditorialPortfolio";
 
 export default function SkillsPage() {
-    return <Skills />;
+  return <EditorialPortfolio initialSection="sec-skills" />;
 }
