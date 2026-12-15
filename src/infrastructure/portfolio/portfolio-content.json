@@ -73,7 +73,9 @@
         "description": "Focusing on System Development, Backend technologies, and Software Engineering principles.",
         "color": "bg-neo-blue"
       }
-    ]
+    ],
+    "siteTitle": "Manuel Dito — Software Engineer",
+    "siteDescription": "Portfolio & engineering notes of Emmanuel Krishnandito Laksana — IT Engineer, Backend & Mobile Developer."
   },
   "copy": {
     "id": {
@@ -93,7 +95,7 @@
       "heroHeadlineBefore": "Membuat aplikasi web & mobile yang ",
       "heroHeadlineEm": "cepat",
       "heroHeadlineAfter": ", rapi, dan enak dipakai.",
-      "heroQuote": "Saya Emmanuel Krishnandito (Manuel Dito), IT Engineer dan developer yang terbiasa membangun sistem dari awal—mulai dari backend API, aplikasi Android Kotlin, sampai infrastruktur server.",
+      "heroQuote": "Saya Emmanuel Krishnandito (Manuel Dito),Fullstack Developer yang terbiasa membangun sistem dari awal—mulai dari backend API,aplikasi siap pakai, hingga infrastruktur server.",
       "ctaProjects": "LIHAT PROYEK →",
       "ctaCv": "UNDUH CV",
       "dossierRoleLbl": "PERAN",
@@ -233,7 +235,29 @@
         "stack": "Python, Machine Learning, UCB, NLP",
         "role": "ML & Backend Developer",
         "category": "python",
-        "link": "https://github.com/arxi-vinder/arxiv_mobile"
+        "link": "https://github.com/arxi-vinder/arxiv_mobile",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Ringkasan & Latar Belakang",
+            "body": "Sistem rekomendasi jurnal ilmiah berbasis Python yang memadukan algoritma Upper Confidence Bound (UCB) dan Content-Based Filtering agar peneliti lebih cepat menemukan paper relevan tanpa terjebak topik yang itu-itu saja."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Arsitektur & Cara Kerja",
+            "body": "Dalam pengerjaan Arxi.vinder, fokus utamanya adalah memastikan alur data tetap ringan, terstruktur, dan mudah dirawat."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Teknologi yang Dipakai",
+            "body": "Proyek ini dibangun menggunakan Python, Machine Learning, UCB, NLP, disesuaikan dengan kebutuhan performa dan keandalan."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Hasil & Pembelajaran",
+            "body": "Berperan sebagai ML & Backend Developer pada tahun 2025, proyek ini melatih ketelitian dalam merancang antarmuka dan alur backend."
+          }
+        ]
       },
       {
         "slug": "ascipleus-cancer-detection",
@@ -245,7 +269,29 @@
         "stack": "Kotlin, TensorFlow Lite, Android SDK",
         "role": "Mobile & ML Engineer",
         "category": "kotlin",
-        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection"
+        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Ringkasan & Latar Belakang",
+            "body": "Aplikasi Android untuk membantu deteksi dini kanker kulit. Pengguna cukup mengunggah foto lesi kulit untuk melihat hasil klasifikasi gambar beserta skor kepercayaannya langsung di perangkat."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Arsitektur & Cara Kerja",
+            "body": "Dalam pengerjaan Ascipleus Cancer Detection, fokus utamanya adalah memastikan alur data tetap ringan, terstruktur, dan mudah dirawat."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Teknologi yang Dipakai",
+            "body": "Proyek ini dibangun menggunakan Kotlin, TensorFlow Lite, Android SDK, disesuaikan dengan kebutuhan performa dan keandalan."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Hasil & Pembelajaran",
+            "body": "Berperan sebagai Mobile & ML Engineer pada tahun 2025, proyek ini melatih ketelitian dalam merancang antarmuka dan alur backend."
+          }
+        ]
       },
       {
         "slug": "culture-connect",
@@ -257,7 +303,29 @@
         "stack": "Kotlin, Retrofit, Google Maps API",
         "role": "Mobile Development Cohort",
         "category": "kotlin",
-        "link": "https://github.com/CultureConnect2024/CultureConnect-MD"
+        "link": "https://github.com/CultureConnect2024/CultureConnect-MD",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Ringkasan & Latar Belakang",
+            "body": "Aplikasi rekomendasi kafe berbasis analisis mood pengguna. Menggabungkan machine learning untuk membaca suasana hati dengan Google Maps API untuk menyarankan tempat nongkrong lokal yang pas."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Arsitektur & Cara Kerja",
+            "body": "Dalam pengerjaan Culture Connect, fokus utamanya adalah memastikan alur data tetap ringan, terstruktur, dan mudah dirawat."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Teknologi yang Dipakai",
+            "body": "Proyek ini dibangun menggunakan Kotlin, Retrofit, Google Maps API, disesuaikan dengan kebutuhan performa dan keandalan."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Hasil & Pembelajaran",
+            "body": "Berperan sebagai Mobile Development Cohort pada tahun 2024, proyek ini melatih ketelitian dalam merancang antarmuka dan alur backend."
+          }
+        ]
       },
       {
         "slug": "ceritain-cerita",
@@ -269,7 +337,29 @@
         "stack": "Kotlin, Firebase Auth, Firestore, MVVM",
         "role": "Android Developer",
         "category": "kotlin",
-        "link": "https://github.com/KrishnanditoLksn/CeritainCerita"
+        "link": "https://github.com/KrishnanditoLksn/CeritainCerita",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Ringkasan & Latar Belakang",
+            "body": "Aplikasi Android yang dibangun dalam 1 bulan untuk membaca dan mengunggah cerita komunitas. Dilengkapi autentikasi pengguna serta penyimpanan data real-time memakai Firebase dan pola MVVM."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Arsitektur & Cara Kerja",
+            "body": "Dalam pengerjaan Certain Cerita App, fokus utamanya adalah memastikan alur data tetap ringan, terstruktur, dan mudah dirawat."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Teknologi yang Dipakai",
+            "body": "Proyek ini dibangun menggunakan Kotlin, Firebase Auth, Firestore, MVVM, disesuaikan dengan kebutuhan performa dan keandalan."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Hasil & Pembelajaran",
+            "body": "Berperan sebagai Android Developer pada tahun 2024, proyek ini melatih ketelitian dalam merancang antarmuka dan alur backend."
+          }
+        ]
       }
     ],
     "en": [
@@ -283,7 +373,29 @@
         "stack": "Python, Machine Learning, UCB, NLP",
         "role": "ML & Backend Developer",
         "category": "python",
-        "link": "https://github.com/arxi-vinder/arxiv_mobile"
+        "link": "https://github.com/arxi-vinder/arxiv_mobile",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Overview & Background",
+            "body": "A Python paper recommender combining Upper Confidence Bound (UCB) with Content-Based Filtering so researchers can surface relevant ArXiv papers without getting stuck in narrow loops."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Architecture & Approach",
+            "body": "While building Arxi.vinder, the main goal was keeping data flows lightweight, structured, and easy to maintain."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Tech Stack",
+            "body": "This project was engineered with Python, Machine Learning, UCB, NLP, chosen for predictable performance and day-to-day reliability."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Outcome & Takeaways",
+            "body": "Serving as ML & Backend Developer in 2025, this build sharpened my focus on readable interfaces and straightforward backend logic."
+          }
+        ]
       },
       {
         "slug": "ascipleus-cancer-detection",
@@ -295,7 +407,29 @@
         "stack": "Kotlin, TensorFlow Lite, Android SDK",
         "role": "Mobile & ML Engineer",
         "category": "kotlin",
-        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection"
+        "link": "https://github.com/KrishnanditoLksn/AslepsiusCancerDetection",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Overview & Background",
+            "body": "An Android app built to support early skin cancer screening. Users upload a lesion photo and get an image classification prediction alongside a confidence score right on their phone."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Architecture & Approach",
+            "body": "While building Ascipleus Cancer Detection, the main goal was keeping data flows lightweight, structured, and easy to maintain."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Tech Stack",
+            "body": "This project was engineered with Kotlin, TensorFlow Lite, Android SDK, chosen for predictable performance and day-to-day reliability."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Outcome & Takeaways",
+            "body": "Serving as Mobile & ML Engineer in 2025, this build sharpened my focus on readable interfaces and straightforward backend logic."
+          }
+        ]
       },
       {
         "slug": "culture-connect",
@@ -307,7 +441,29 @@
         "stack": "Kotlin, Retrofit, Google Maps API",
         "role": "Mobile Development Cohort",
         "category": "kotlin",
-        "link": "https://github.com/CultureConnect2024/CultureConnect-MD"
+        "link": "https://github.com/CultureConnect2024/CultureConnect-MD",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Overview & Background",
+            "body": "A mood-based cafe discovery app. It pairs sentiment analysis with the Google Maps API to match local spots to how the user is feeling."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Architecture & Approach",
+            "body": "While building Culture Connect, the main goal was keeping data flows lightweight, structured, and easy to maintain."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Tech Stack",
+            "body": "This project was engineered with Kotlin, Retrofit, Google Maps API, chosen for predictable performance and day-to-day reliability."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Outcome & Takeaways",
+            "body": "Serving as Mobile Development Cohort in 2024, this build sharpened my focus on readable interfaces and straightforward backend logic."
+          }
+        ]
       },
       {
         "slug": "ceritain-cerita",
@@ -319,14 +475,36 @@
         "stack": "Kotlin, Firebase Auth, Firestore, MVVM",
         "role": "Android Developer",
         "category": "kotlin",
-        "link": "https://github.com/KrishnanditoLksn/CeritainCerita"
+        "link": "https://github.com/KrishnanditoLksn/CeritainCerita",
+        "sections": [
+          {
+            "id": "proj-overview",
+            "heading": "01. Overview & Background",
+            "body": "Built in one month, this Android app lets readers browse and publish community stories with Firebase authentication, Firestore storage, and clean MVVM architecture."
+          },
+          {
+            "id": "proj-architecture",
+            "heading": "02. Architecture & Approach",
+            "body": "While building Certain Cerita App, the main goal was keeping data flows lightweight, structured, and easy to maintain."
+          },
+          {
+            "id": "proj-stack",
+            "heading": "03. Tech Stack",
+            "body": "This project was engineered with Kotlin, Firebase Auth, Firestore, MVVM, chosen for predictable performance and day-to-day reliability."
+          },
+          {
+            "id": "proj-outcome",
+            "heading": "04. Outcome & Takeaways",
+            "body": "Serving as Android Developer in 2024, this build sharpened my focus on readable interfaces and straightforward backend logic."
+          }
+        ]
       }
     ]
   },
   "articles": {
     "id": [
       {
-        "meta": "CATATAN 01 • 12 DES 2026 • 6 MENIT BACA",
+        "meta": "Blog 01 • 12 DES 2026 • 6 MENIT BACA",
         "title": "Menjaga Skema Prisma Tetap Rapi",
         "summary": "Kebiasaan kecil soal relasi database, index, dan cara migrasi yang aman biar tidak bikin panik di server produksi.",
         "sections": [
@@ -667,7 +845,8 @@
           "quote": "“Ada yang lain di senyummu, yang membuat lidahku gugup tak bergerak.”",
           "note": "Klasik rock Indonesia yang selalu membawa nostalgia hangat."
         }
-      ]
+      ],
+      "sectionTitle": "Things I Love"
     },
     "en": {
       "kicker": "SECTION 05 // OFF THE CLOCK",
@@ -784,7 +963,8 @@
           "quote": "“Ada yang lain di senyummu, yang membuat lidahku gugup tak bergerak.”",
           "note": "An Indonesian rock classic full of warm nostalgia."
         }
-      ]
+      ],
+      "sectionTitle": "Things I Love"
     }
   },
   "projectCategories": [

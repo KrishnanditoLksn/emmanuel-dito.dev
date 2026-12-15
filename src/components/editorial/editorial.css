@@ -415,6 +415,78 @@
   border-bottom: 1px solid var(--rule);
 }
 
+/* OPSI 03: HORIZONTAL CASE-STUDY ROWS */
+.ed-case-list {
+  border-top: 1px solid var(--rule);
+}
+
+.ed-case-row {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: center;
+}
+
+.ed-case-thumb {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  aspect-ratio: 16 / 10;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ed-case-row:hover .ed-case-thumb {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.ed-case-thumb-title {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.ed-case-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ed-case-title {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.05;
+}
+
+.ed-case-desc {
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 10px 0 14px;
+  max-width: 720px;
+}
+
+.ed-case-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ed-case-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .ed-project-list {
   border-right: 1px solid var(--rule);
 }
@@ -950,17 +1022,98 @@
 
 .ed-contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 36px;
+  align-items: start;
 }
 
-.ed-cv-item {
-  padding: 14px 0;
-  border-bottom: 1px solid var(--rule-soft);
+.ed-exp-list {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
+  flex-direction: column;
+  border-top: 1px solid var(--rule);
+}
+
+.ed-exp-card {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.ed-exp-card:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.ed-exp-badge {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.ed-exp-role {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.ed-exp-company {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.ed-exp-period {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ed-exp-present-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.ed-exp-desc {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.ed-exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.ed-exp-tag {
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid var(--rule-soft);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 3px 8px;
 }
 
 .ed-form-box {
@@ -1169,6 +1322,7 @@
   }
   .ed-about-grid,
   .ed-projects-layout,
+  .ed-case-row,
   .ed-blog-grid,
   .ed-article-reader,
   .ed-cap-grid,
@@ -1230,9 +1384,18 @@
   .ed-form-box {
     padding: 16px;
   }
-  .ed-cv-item {
-    flex-direction: column;
-    gap: 4px;
+  .ed-exp-card {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+    padding: 16px 0;
+  }
+  .ed-exp-badge {
+    width: 38px;
+    height: 38px;
+    font-size: 11px;
+  }
+  .ed-exp-role {
+    font-size: 16px;
   }
   .ed-list-row {
     grid-template-columns: 32px 1fr;

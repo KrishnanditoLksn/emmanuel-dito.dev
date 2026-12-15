@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Link from "next/link";
 import {
   Lang,
   PortfolioProject,
@@ -33,20 +34,24 @@ export function ProjectsSection({
   onViewAll,
 }: ProjectsSectionProps) {
   const [filter, setFilter] = useState<string>("all");
-  const [selectedIdx, setSelectedIdx] = useState(0);
 
   const filtered = projects
     .map((p, idx) => ({ ...p, originalIdx: idx }))
     .filter((p) => filter === "all" || p.category === filter);
 
-  const current = projects[selectedIdx] ?? projects[0];
+  const readCaseLabel =
+    lang === "id" ? "BACA DETAIL PROYEK →" : "READ CASE STUDY →";
 
   return (
     <section id="sec-projects" className="ed-section">
       <SectionHeader
         kicker={copy.sec2Kicker}
         title={copy.sec2Title}
-        hint={copy.sec2Hint}
+        hint={
+          lang === "id"
+            ? "KLIK UNTUK BACA HALAMAN DETAIL"
+            : "CLICK TO OPEN CASE STUDY"
+        }
         actionLabel={copy.viewAllBtn}
         onAction={onViewAll}
       />
@@ -76,62 +81,72 @@ export function ProjectsSection({
         </span>
       </div>
 
-      <div className="ed-projects-layout">
-        <div className="ed-project-list">
-          {filtered.map((proj) => (
-            <button
-              key={proj.slug}
-              type="button"
-              className={`ed-project-row ${
-                selectedIdx === proj.originalIdx ? "selected" : ""
-              }`}
-              onClick={() => setSelectedIdx(proj.originalIdx)}
-            >
-              <span className="font-editorial-mono ed-p-idx">
-                0{proj.originalIdx + 1}
-              </span>
-              <div>
-                <div className="ed-p-title">{proj.title}</div>
-                <div className="ed-p-sub">{proj.subtitle}</div>
-              </div>
-              <span className="font-editorial-mono">{proj.category}</span>
-            </button>
-          ))}
-        </div>
+      {/* OPSI 03: Horizontal Case-Study Rows */}
+      <div className="ed-case-list">
+        {filtered.map((proj) => {
+          const stackItems = proj.stack
+            .split(",")
+            .map((s) => s.trim())
+            .filter(Boolean);
 
-        <aside className="ed-project-inspector">
-          <div>
-            <span className="font-editorial-mono" style={{ color: "var(--accent)" }}>
-              {current.kicker}
-            </span>
-            <h3 className="ed-insp-title">{current.title}</h3>
-            <p className="ed-insp-body">{current.desc}</p>
-            <div className="ed-insp-specs">
+          return (
+            <article key={proj.slug} className="ed-case-row">
+              <Link
+                href={`/projects/${proj.slug}`}
+                className="ed-case-thumb"
+                style={{ textDecoration: "none", color: "inherit" }}
+              >
+                <span className="font-editorial-mono" style={{ color: "var(--accent)" }}>
+                  0{proj.originalIdx + 1} // {proj.category} • {proj.year}
+                </span>
+                <div className="ed-case-thumb-title">{proj.title}</div>
+              </Link>
+
               <div>
-                <span className="font-editorial-mono">{copy.specYear}</span>
-                <strong>{current.year}</strong>
+                <div className="ed-case-head">
+                  <Link
+                    href={`/projects/${proj.slug}`}
+                    style={{ textDecoration: "none", color: "inherit" }}
+                  >
+                    <h3 className="ed-case-title">{proj.title}</h3>
+                  </Link>
+                  <span className="font-editorial-mono" style={{ color: "var(--muted)" }}>
+                    {proj.role}
+                  </span>
+                </div>
+
+                <p className="ed-case-desc">{proj.desc}</p>
+
+                <div className="ed-case-footer">
+                  <div className="ed-exp-tags" style={{ marginTop: 0 }}>
+                    {stackItems.map((tech) => (
+                      <span key={tech} className="ed-exp-tag">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="ed-case-actions">
+                    <Link
+                      href={`/projects/${proj.slug}`}
+                      className="ed-btn-solid font-editorial-mono"
+                    >
+                      {readCaseLabel}
+                    </Link>
+                    <a
+                      href={proj.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="ed-btn-ghost font-editorial-mono"
+                    >
+                      {copy.btnOpenRepo}
+                    </a>
+                  </div>
+                </div>
               </div>
-              <div>
-                <span className="font-editorial-mono">{copy.specStack}</span>
-                <strong style={{ textAlign: "right" }}>{current.stack}</strong>
-              </div>
-              <div>
-                <span className="font-editorial-mono">{copy.specRole}</span>
-                <strong style={{ textAlign: "right" }}>{current.role}</strong>
-              </div>
-            </div>
-          </div>
-          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
-            <a
-              href={current.link}
-              target="_blank"
-              rel="noreferrer"
-              className="ed-btn-solid font-editorial-mono"
-            >
-              {copy.btnOpenRepo}
-            </a>
-          </div>
-        </aside>
+            </article>
+          );
+        })}
       </div>
     </section>
   );

@@ -54,7 +54,7 @@ export function ThingsILoveSection({
     <section id="sec-love" className="ed-section">
       <SectionHeader
         kicker={data.kicker}
-        title="Things I Love"
+        title={data.sectionTitle || "Things I Love"}
         hint={data.hint}
         actionLabel={viewAllLabel}
         onAction={onViewAll}

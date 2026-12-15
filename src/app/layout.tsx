@@ -1,8 +1,10 @@
 import "../index.css";
+import { portfolioMeta } from "../infrastructure/portfolio/portfolioRepository";
 
 export const metadata = {
-  title: "Manuel Dito — Software Engineer",
+  title: portfolioMeta.siteTitle || "Manuel Dito — Software Engineer",
   description:
+    portfolioMeta.siteDescription ||
     "Portfolio & engineering notes of Emmanuel Krishnandito Laksana — IT Engineer, Backend & Mobile Developer.",
 };
 

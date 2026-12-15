@@ -10,6 +10,8 @@ import {
 import { Experience } from "../../components/data/ResumeData";
 
 export interface PortfolioMeta {
+  siteTitle?: string;
+  siteDescription?: string;
   brandName: string;
   editionLabel: string;
   email: string;
