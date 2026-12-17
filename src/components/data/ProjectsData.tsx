@@ -1,4 +1,4 @@
-export interface Project {
+﻿export interface Project {
     slug: string;
     keyList: number;
     title: string;

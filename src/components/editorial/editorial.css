@@ -4,6 +4,57 @@
   padding: clamp(14px, 2.5vw, 24px) clamp(16px, 3.2vw, 32px) clamp(48px, 6vw, 80px);
 }
 
+@keyframes edSnowFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--snow-drift, 18px), 50vh, 0) rotate(180deg);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0) rotate(360deg);
+  }
+}
+
+.ed-snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  overflow: hidden;
+}
+
+.ed-snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
+  animation-name: edSnowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.ed-snowflake--glyph {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--muted);
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+  line-height: 1;
+}
+
+body.night .ed-snowflake {
+  border-color: transparent;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.55);
+}
+
+body.night .ed-snowflake--glyph {
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .ed-page > *,
 .ed-section > *,
 .ed-about-grid > *,
@@ -362,6 +413,47 @@
   gap: 16px;
 }
 
+.ed-dossier-clipper {
+  position: relative;
+  border-bottom: none;
+  padding: 26px 22px 30px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  box-shadow: 5px 6px 0 rgba(17, 17, 17, 0.08);
+}
+
+.ed-dossier-clipper:active {
+  cursor: grabbing;
+}
+
+.ed-dossier-clipper::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 10px;
+  background-image:
+    linear-gradient(135deg, var(--surface) 50%, transparent 50%),
+    linear-gradient(225deg, var(--surface) 50%, transparent 50%);
+  background-size: 14px 10px;
+  background-repeat: repeat-x;
+  filter: drop-shadow(0 1px 0 var(--rule));
+  pointer-events: none;
+}
+
+.ed-dossier-pin {
+  position: absolute;
+  top: -15px;
+  right: 22px;
+  width: 24px;
+  height: 44px;
+  color: var(--accent);
+  transform-origin: top center;
+  pointer-events: none;
+}
+
 .ed-dossier-row {
   border-bottom: 1px solid var(--rule-soft);
   padding-bottom: 10px;
@@ -615,6 +707,139 @@
 .ed-blog-card p {
   font-size: 13px;
   color: var(--muted);
+}
+
+.ed-card-author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ed-card-author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ed-card-author-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.ed-card-meta {
+  font-size: 10.5px;
+  color: var(--accent);
+}
+
+.ed-author-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.ed-author-avatar--md {
+  width: 38px;
+  height: 38px;
+  font-size: 12px;
+}
+
+.ed-author-avatar--lg {
+  width: 48px;
+  height: 48px;
+  font-size: 14px;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ed-article-byline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  margin-bottom: 24px;
+  border-top: 1px solid var(--rule-soft);
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.ed-byline-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ed-byline-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ed-byline-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ed-byline-sep {
+  color: var(--muted);
+}
+
+.ed-byline-role {
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.ed-byline-meta {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ed-author-footer {
+  margin-top: 36px;
+  padding: 20px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ed-author-footer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ed-author-footer-kicker {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.ed-author-footer-name {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.ed-author-footer-bio {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 0;
 }
 
 .ed-article-reader {

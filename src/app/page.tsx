@@ -1,5 +1,11 @@
 import EditorialPortfolio from "../components/editorial/EditorialPortfolio";
+import { SeasonalSnowfall } from "../components/editorial/atoms/SeasonalSnowfall";
 
 export default function Home() {
-  return <EditorialPortfolio initialSection="sec-about" />;
+  return (
+    <>
+      <SeasonalSnowfall />
+      <EditorialPortfolio initialSection="sec-about" />
+    </>
+  );
 }

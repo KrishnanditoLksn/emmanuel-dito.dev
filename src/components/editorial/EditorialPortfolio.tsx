@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import "./editorial.css";
 import { SectionId } from "../../domain/portfolio/entities";
@@ -48,6 +49,15 @@ const sectionSwipeVariants = {
   }),
 };
 
+const SECTION_ROUTES: Record<SectionId, string> = {
+  "sec-about": "/",
+  "sec-projects": "/projects",
+  "sec-blog": "/notes",
+  "sec-skills": "/skills",
+  "sec-love": "/favs",
+  "sec-contact": "/cvs",
+};
+
 interface EditorialPortfolioProps {
   initialSection?: SectionId;
 }
@@ -55,6 +65,8 @@ interface EditorialPortfolioProps {
 export default function EditorialPortfolio({
   initialSection = "sec-about",
 }: EditorialPortfolioProps) {
+  const router = useRouter();
+  const pathname = usePathname();
   const state = usePortfolioState(initialSection);
   const [archiveSection, setArchiveSection] = useState<SectionId | null>(null);
   const t = editorialCopy[state.lang] as Record<string, string>;
@@ -63,6 +75,10 @@ export default function EditorialPortfolio({
   const handleNavSelect = (id: SectionId) => {
     setArchiveSection(null);
     state.selectSection(id);
+    const targetRoute = SECTION_ROUTES[id];
+    if (targetRoute && pathname !== targetRoute) {
+      router.push(targetRoute);
+    }
   };
 
   const openListView = (id: SectionId) => {
@@ -131,8 +147,7 @@ export default function EditorialPortfolio({
             description: a.summary,
             metaRight: `${a.sections.length} SECTIONS`,
             onSelect: () => {
-              setArchiveSection(null);
-              state.selectSection("sec-blog");
+              handleNavSelect("sec-blog");
             },
           })),
         };

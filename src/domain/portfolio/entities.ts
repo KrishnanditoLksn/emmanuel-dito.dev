@@ -47,6 +47,8 @@ export interface EditorialArticle {
   meta: string;
   title: string;
   summary: string;
+  author?: string;
+  authorRole?: string;
   sections: ArticleSection[];
 }
 
